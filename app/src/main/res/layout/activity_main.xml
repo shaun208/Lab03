@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="@dimen/length"
+        android:layout_height="@dimen/length"
+        android:text="Top Left"
+        android:tag="topLeft"
+        android:id="@+id/topLeftTextView"
+        android:gravity="center"
+        android:textSize="@dimen/textSize"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.007" />
+    <TextView
+        android:layout_width="@dimen/length"
+        android:layout_height="@dimen/length"
+        android:text="Top Right"
+        android:id="@+id/topRightTextView"
+        android:gravity="center"
+        android:tag="topRight"
+        android:textSize="@dimen/textSize"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.007" />
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="@dimen/length"
+        android:layout_height="@dimen/length"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:id="@+id/bottomLeft_button"
+        android:text="Bottom LEFT"
+        app:layout_constraintLeft_toLeftOf="parent"/>
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="@dimen/length"
+        android:layout_height="@dimen/length"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:id="@+id/bottomRight_button"
+        android:text="Bottom RIGHT"
+        app:layout_constraintRight_toRightOf="parent"/>
+    <androidx.appcompat.widget.AppCompatSeekBar
+        android:id="@+id/seekBar"
+        android:layout_width="match_parent"
+        android:min="5"
+        android:max="100"
+        android:progress="30"
+        android:progressTint="@color/teal_700"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        />
+</androidx.constraintlayout.widget.ConstraintLayout>
